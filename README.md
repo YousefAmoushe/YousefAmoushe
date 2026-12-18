@@ -133,12 +133,11 @@ Focus areas:
 
 ## Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YousefAmoushe)
-
 <div align="center">
 
-**Building. Learning. Improving.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0369A1&height=100&section=footer" width="100%"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousef-amoushe-181956215/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yousefamoushe22@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YousefAmoushe)
 
 </div>
+
